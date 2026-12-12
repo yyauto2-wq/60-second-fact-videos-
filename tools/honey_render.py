@@ -254,7 +254,7 @@ def s_cta(ctx, t):
         tw = ctx.text_extents("60")[4]; ctx.move_to(-tw / 2 - 4, 42); ctx.show_text("60"); ctx.restore()
     caption(ctx, "Follow for a new fact every day!", t, hl="fact")
 
-SCENES = [(s_hook, 3.5), (s_pyramid, 4.5), (s_found, 4.5), (s_why, 4.5), (s_cta, 3.0)]
+SCENES = [(s_hook, 3.9), (s_pyramid, 5.4), (s_found, 4.6), (s_why, 5.7), (s_cta, 3.0)]
 TOTAL = sum(d for _, d in SCENES)
 
 def frame_at(T):
